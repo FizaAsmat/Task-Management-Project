@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+python-jose
+python-dotenv
+python-multipart
+passlib
+pydantic[email]
